@@ -2,91 +2,149 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abay Furniture | Sofas and como, made in Addis Ababa</title>
-<meta name="description" content="Handmade sofas and como (bedside tables and chests of drawers), made to order in Addis Ababa, with delivery across the city.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#143528">
+<title>Abay Furniture | Custom sofas and como in Addis Ababa</title>
+<meta name="description" content="Abay Furniture makes custom sofas and como (bedside tables and chests of drawers) in Addis Ababa, with delivery and set-up included.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F6F9FF;
-  --ink:#0E1B33;
-  --pine:#1B55F0;
-  --oak:#7FA8FF;
-  --mist:#E6EEFF;
+  --green:#143528;
+  --green2:#1E4A38;
+  --green3:#2C6049;
+  --paper:#F7F6F2;
+  --sand:#ECE9E0;
+  --gold:#C2A267;
+  --ink:#16231D;
   --white:#FFFFFF;
-  --serif:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;
+  --serif:"Cormorant Garamond",Georgia,serif;
   --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.6;font-size:1.05rem}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:1.05rem}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--oak);outline-offset:3px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05}
+em{font-style:italic;color:var(--gold)}
 
 /* header */
-header{position:sticky;top:0;z-index:5;background:var(--white);border-bottom:1px solid var(--mist)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.25rem;max-width:1100px;margin:0 auto;flex-wrap:wrap}
-.logo{font-family:var(--serif);font-size:1.3rem;text-decoration:none}
-nav{display:flex;gap:1.4rem;flex-wrap:wrap}
-nav a{text-decoration:none;font-weight:500}
-nav a:hover{color:var(--pine);text-decoration:underline;text-underline-offset:4px}
+header{position:sticky;top:0;z-index:10;background:var(--green);color:var(--paper);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 1.25rem;max-width:1140px;margin:0 auto;flex-wrap:wrap}
+.logo{font-family:var(--serif);font-size:1.7rem;font-weight:600;text-decoration:none;letter-spacing:.01em}
+nav{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:.98rem}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:var(--green);padding:.8rem 1.5rem;border-radius:2px;text-decoration:none;font-weight:600;border:2px solid var(--gold);cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:var(--paper);border-color:rgba(247,246,242,.55)}
+.btn.line:hover{background:var(--paper);color:var(--green)}
+.btn.dark{background:var(--green);color:var(--paper);border-color:var(--green)}
+.btn.dark:hover{background:var(--green3);border-color:var(--green3)}
+.btn.dark.line{background:transparent;color:var(--green)}
+.btn.dark.line:hover{background:var(--green);color:var(--paper)}
+header .btn{padding:.5rem 1.1rem}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:4rem 0 3.5rem}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.05;letter-spacing:-.025em}
-.hero p{margin:1.4rem 0 2rem;max-width:34rem;font-size:1.15rem}
-.btn{display:inline-block;background:var(--pine);color:var(--white);padding:.85rem 1.6rem;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--pine);cursor:pointer;font-family:inherit;font-size:1rem}
-.btn:hover{background:var(--ink);border-color:var(--ink)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);margin-left:.6rem}
-.btn.ghost:hover{background:var(--ink);color:var(--white)}
-.stage{background:var(--mist);border-radius:28px;aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center;padding:0 8% 9%;color:var(--pine)}
-.stage svg{width:100%;height:auto;stroke-width:2.4}
-.stage .floor{stroke:var(--oak)}
+.hero{background:var(--green);color:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding-top:4rem;padding-bottom:4.5rem}
+.kicker{color:var(--gold);font-weight:500;letter-spacing:.04em;margin-bottom:1rem}
+h1{font-size:clamp(3rem,7.5vw,5.6rem);letter-spacing:-.01em}
+.hero p.lead{font-size:1.25rem;margin:1.4rem 0 2rem;max-width:30rem;opacity:.92}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.tags{margin-top:1.8rem;display:flex;gap:1.4rem;flex-wrap:wrap;font-size:.95rem;opacity:.8}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.tile{border-radius:3px;aspect-ratio:1/1.15;display:flex;align-items:center;justify-content:center;padding:1.2rem;color:var(--paper)}
+.tile svg{width:100%;height:auto;stroke-width:2.4;max-width:150px}
+.tile:nth-child(1){background:var(--green3)}
+.tile:nth-child(2){background:var(--green2);transform:translateY(1.5rem)}
+.tile:nth-child(3){background:var(--green2)}
+.tile:nth-child(4){background:var(--green3);transform:translateY(1.5rem)}
+.tile{color:var(--sand)}
+
+/* stats */
+.stats{background:var(--green2);color:var(--paper)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:1.8rem;padding-bottom:1.8rem}
+.stat b{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;color:var(--gold);line-height:1.1}
+.stat span{font-size:.95rem;opacity:.85}
+
+/* sections */
+section{padding:5rem 0}
+.head{margin-bottom:2.2rem}
+.label{color:var(--green3);font-weight:600;font-size:.95rem;margin-bottom:.5rem}
+h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+.head p{margin-top:.7rem;max-width:34rem}
+
+/* collections */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.coll{display:flex;flex-direction:column;justify-content:space-between;min-height:280px;padding:1.8rem;background:var(--green);color:var(--paper);text-decoration:none;border-radius:3px;overflow:hidden;position:relative}
+.coll:nth-child(2){background:var(--green3)}
+.coll h3{font-size:2.4rem}
+.coll span{font-weight:500;color:var(--gold)}
+.coll svg{position:absolute;right:1.2rem;top:1.2rem;width:46%;max-width:210px;stroke-width:2;color:rgba(247,246,242,.5)}
+.coll:hover svg{color:var(--gold)}
 
 /* shop */
-section{padding:4rem 0}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin-bottom:.6rem}
-.sub{max-width:36rem;margin-bottom:1.8rem}
-.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
-.tab{font-family:inherit;font-size:1rem;font-weight:500;padding:.55rem 1.1rem;border-radius:999px;border:1.5px solid var(--pine);background:transparent;color:var(--pine);cursor:pointer}
-.tab[aria-pressed="true"]{background:var(--pine);color:var(--white)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem}
-.card{background:var(--white);border:1px solid #D5E2FF;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.thumb{background:var(--mist);color:var(--pine);padding:1.6rem 2rem;display:flex;justify-content:center}
-.thumb svg{width:100%;max-width:170px;height:auto;stroke-width:3}
-.info{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.25rem;flex:1}
-.info h3{font-family:var(--serif);font-weight:600;font-size:1.2rem}
-.info .mat{font-size:.95rem;opacity:.75}
-.info .price{font-weight:600;margin-top:.4rem}
-.info a{margin-top:auto;padding-top:.7rem;font-weight:600;color:var(--pine)}
+#shop{background:var(--sand)}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.tab{font-family:inherit;font-size:1rem;font-weight:500;padding:.5rem 1.2rem;border-radius:2px;border:1.5px solid var(--green);background:transparent;color:var(--green);cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--green);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{background:var(--white);border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{background:var(--green2);color:var(--sand);padding:1.4rem 2rem;display:flex;justify-content:center;align-items:center;min-height:190px}
+.thumb svg{width:100%;max-width:170px;height:auto;stroke-width:2.6}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;margin:-1.4rem -2rem;max-width:none;width:calc(100% + 4rem);height:calc(100% + 2.8rem)}
+.info{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.2rem;flex:1}
+.info h3{font-size:1.6rem}
+.mat{font-size:.95rem;opacity:.75}
+.price{font-weight:600;margin-top:.4rem}
+.info a{margin-top:auto;padding-top:.7rem;font-weight:600;color:var(--green3)}
 
-/* promises */
-.band{background:var(--pine);color:var(--white)}
-.band h3{font-size:1.3rem}
-.band .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
-.band h3{font-family:var(--serif);font-weight:600;font-size:1.35rem;margin-bottom:.4rem}
-.band p{opacity:.9}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about p{margin:1rem 0 1.8rem;max-width:32rem}
+.about .panel{background:var(--green);color:var(--sand);border-radius:3px;aspect-ratio:5/4;display:flex;align-items:center;justify-content:center;padding:2rem}
+.about .panel svg{width:80%;max-width:360px;stroke-width:1.8}
+
+/* promise */
+.promise{background:var(--green);color:var(--paper)}
+.promise .label{color:var(--gold)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.three h3{font-size:1.9rem;margin-bottom:.4rem}
+.three p{opacity:.88}
+.three div{border-top:1px solid rgba(247,246,242,.3);padding-top:1.2rem}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--green);padding-top:1rem}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:2.4rem;font-weight:600;color:var(--gold);line-height:1;display:block;margin-bottom:.4rem}
+.steps h3{font-size:1.6rem;margin-bottom:.3rem}
 
 /* contact */
+#contact{background:var(--sand)}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
 dl{display:grid;gap:1rem;margin-top:1.4rem}
 dt{font-weight:600}
 form{display:grid;gap:1rem}
 label{display:grid;gap:.3rem;font-weight:500}
-input,select,textarea{font:inherit;padding:.7rem .8rem;border:1.5px solid #AFC2E8;border-radius:10px;background:var(--white);color:var(--ink)}
+input,select,textarea{font:inherit;padding:.7rem .8rem;border:1.5px solid #A9B3AC;border-radius:2px;background:var(--white);color:var(--ink)}
 textarea{min-height:110px;resize:vertical}
-.note{min-height:1.4rem;font-weight:500;color:var(--pine)}
+.note{min-height:1.4rem;font-weight:500;color:var(--green3)}
 
-footer{padding:2rem 0;border-top:1px solid var(--mist);font-size:.95rem}
+footer{background:var(--green);color:var(--paper);padding:2rem 0 calc(2rem + env(safe-area-inset-bottom,0px));font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
-@media (max-width:820px){
-  .hero,.contact,.band .cols{grid-template-columns:1fr}
-  .stage{max-width:380px;border-radius:24px}
-  .hero{padding-top:2.5rem}
+@media (max-width:860px){
+  .hero .wrap,.about,.contact,.cols{grid-template-columns:1fr}
+  .stats .wrap,.steps{grid-template-columns:1fr 1fr}
+  .three{grid-template-columns:1fr}
+  .hero .wrap{padding-top:2.5rem;padding-bottom:3.5rem}
+  section{padding:3.5rem 0}
 }
+@media (max-width:480px){.stats .wrap,.steps{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -99,18 +157,6 @@ footer{padding:2rem 0;border-top:1px solid var(--mist);font-size:.95rem}
     </symbol>
     <symbol id="chair" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
       <rect x="40" y="6" width="40" height="36" rx="5"/><rect x="34" y="42" width="52" height="10" rx="3"/><path d="M40 52v22M80 52v22"/>
-    </symbol>
-    <symbol id="table" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="10" y="26" width="100" height="9" rx="3"/><path d="M22 35v38M98 35v38M22 46h76"/>
-    </symbol>
-    <symbol id="bed" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="10" y="10" width="100" height="40" rx="4"/><rect x="10" y="42" width="100" height="18" rx="3"/><rect x="20" y="30" width="30" height="12" rx="4"/><rect x="58" y="30" width="30" height="12" rx="4"/><path d="M14 60v12M106 60v12"/>
-    </symbol>
-    <symbol id="desk" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="8" y="24" width="104" height="8" rx="3"/><path d="M16 32v40"/><rect x="72" y="32" width="34" height="26" rx="2"/><path d="M80 45h18M106 58v14"/>
-    </symbol>
-    <symbol id="shelf" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="30" y="6" width="60" height="68" rx="3"/><path d="M30 28h60M30 50h60M60 28v22"/>
     </symbol>
     <symbol id="como" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
       <rect x="22" y="8" width="76" height="58" rx="3"/><path d="M22 28h76M22 47h76M52 18h16M52 37h16M52 56h16M30 66v8M90 66v8"/>
@@ -125,53 +171,122 @@ footer{padding:2rem 0;border-top:1px solid var(--mist);font-size:.95rem}
   <div class="bar">
     <a class="logo" href="#top">Abay Furniture</a>
     <nav aria-label="Main">
+      <a href="#collections">Collections</a>
       <a href="#shop">Shop</a>
-      <a href="#promise">Why us</a>
-      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+      <a href="#process">How to order</a>
+      <a class="btn" href="#contact">Request a quote</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="wrap hero">
-    <div>
-      <h1>Sofas and como built to last in your home for years.</h1>
-      <p>Comfortable sofas and sturdy como, made to order in our Addis Ababa workshop and delivered to your door.</p>
-      <a class="btn" href="#shop">Browse our range</a>
-      <a class="btn ghost" href="#contact">Request a quote</a>
-    </div>
-    <div class="stage" role="img" aria-label="Line drawing of a sofa">
-      <svg viewBox="0 0 120 84" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-        <use href="#sofa" width="120" height="80"/>
-        <path class="floor" d="M0 76h120"/>
-      </svg>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Abay Furniture, Addis Ababa</p>
+        <h1>Make your house feel like <em>home</em>.</h1>
+        <p class="lead">Custom sofas and como, crafted in our Addis Ababa workshop.</p>
+        <div class="actions">
+          <a class="btn" href="#shop">Shop collections</a>
+          <a class="btn line" href="#contact">Request a quote</a>
+        </div>
+        <div class="tags"><span>Made to measure</span><span>Delivery in Addis Ababa</span></div>
+      </div>
+      <div class="collage" aria-hidden="true">
+        <div class="tile"><svg viewBox="0 0 120 80" fill="none"><use href="#sofa" width="120" height="80"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 120 80" fill="none"><use href="#como" width="120" height="80"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 120 80" fill="none"><use href="#chair" width="120" height="80"/></svg></div>
+        <div class="tile"><svg viewBox="0 0 120 80" fill="none"><use href="#bedside" width="120" height="80"/></svg></div>
+      </div>
     </div>
   </div>
 
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>2</b><span>Collections: sofa and como</span></div>
+      <div class="stat"><b>100%</b><span>Made to measure</span></div>
+      <div class="stat"><b>3 to 8 weeks</b><span>Typical lead time</span></div>
+      <div class="stat"><b>Addis</b><span>Delivery and set-up</span></div>
+    </div>
+  </div>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Collections</p>
+        <h2>Furniture for every room</h2>
+        <p>Comfortable sofas for the living room, and como for the bedroom and hallway.</p>
+      </div>
+      <div class="cols">
+        <a class="coll" href="#shop" data-room="Sofa"><svg viewBox="0 0 120 80" fill="none"><use href="#sofa" width="120" height="80"/></svg><h3>Sofas</h3><span>View sofas</span></a>
+        <a class="coll" href="#shop" data-room="Como"><svg viewBox="0 0 120 80" fill="none"><use href="#como" width="120" height="80"/></svg><h3>Como</h3><span>View como</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="shop">
     <div class="wrap">
-      <h2>Sofas and como</h2>
-      <p class="sub">Every piece is made to order. Pick your size, wood and fabric, and we confirm the final price before we start.</p>
-      <div class="tabs" role="group" aria-label="Filter by type" id="tabs"></div>
+      <div class="head">
+        <p class="label">Shop</p>
+        <h2>Our picks</h2>
+        <p>Every piece is made to order. Choose your size, wood and fabric, and we confirm the final price before we start.</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Filter by collection" id="tabs"></div>
       <div class="grid" id="grid"></div>
     </div>
   </section>
 
-  <section class="band" id="promise">
-    <div class="wrap cols">
-      <div><h3>Made to your size</h3><p>Tell us the space and we adjust the length, height and finish to fit it.</p></div>
-      <div><h3>Delivered and set up</h3><p>Our team delivers across Addis Ababa, carries it in and assembles it for you.</p></div>
-      <div><h3>Two-year guarantee</h3><p>If a joint loosens or a frame fails, we repair it at no cost.</p></div>
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <p class="label">About</p>
+        <h2>Crafted for modern living.</h2>
+        <p>Abay Furniture builds sofas and como in Addis Ababa. We tailor every detail to your home: the size, the fabric and the finish.</p>
+        <a class="btn dark" href="#process">See how we work</a>
+      </div>
+      <div class="panel" aria-hidden="true"><svg viewBox="0 0 120 80" fill="none"><use href="#sofa" width="120" height="80"/></svg></div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Our promise</p>
+        <h2>Why Abay</h2>
+      </div>
+      <div class="three">
+        <div><h3>Skilled craftsmen</h3><p>Local artisans working with good materials.</p></div>
+        <div><h3>Made for you</h3><p>Your size, your fabric and your finish.</p></div>
+        <div><h3>Built to last</h3><p>Strong frames that stay comfortable and look good for years.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="head">
+        <p class="label">Process</p>
+        <h2>How to order</h2>
+        <p>From first idea to delivery at your door.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Choose</h3><p>Pick a piece, or send us a photo of your room.</p></li>
+        <li><h3>Measure</h3><p>We visit your home in Addis Ababa and take the measurements.</p></li>
+        <li><h3>Confirm</h3><p>You approve the fabric, finish, price and timeline.</p></li>
+        <li><h3>Deliver</h3><p>We build it in our workshop, then deliver and set it up.</p></li>
+      </ol>
     </div>
   </section>
 
   <section id="contact">
     <div class="wrap contact">
       <div>
-        <h2>Visit the showroom or ask for a quote</h2>
-        <p>Come and sit on our sofas, open the como drawers, and see fabric samples in person.</p>
+        <p class="label">Contact</p>
+        <h2>Request a quote</h2>
+        <p style="margin-top:.7rem">Visit the showroom to sit on our sofas, open the como drawers and see fabric samples.</p>
         <dl>
-          <div><dt>Showroom</dt><dd>Bole Road, Addis Ababa</dd></div>
+          <div><dt>Showroom</dt><dd>Addis Ababa (add your address)</dd></div>
           <div><dt>Open</dt><dd>Monday to Saturday, 8:30 am to 6:00 pm</dd></div>
           <div><dt>Phone</dt><dd><a href="tel:+251911000000">+251 911 000 000</a></dd></div>
           <div><dt>Email</dt><dd><a href="mailto:info@example.com">info@example.com</a></dd></div>
@@ -186,7 +301,7 @@ footer{padding:2rem 0;border-top:1px solid var(--mist);font-size:.95rem}
           </select>
         </label>
         <label>Details<textarea name="msg" placeholder="Size, wood or fabric, colour, delivery area"></textarea></label>
-        <button class="btn" type="submit">Send request</button>
+        <button class="btn dark" type="submit">Send request</button>
         <p class="note" id="note" role="status"></p>
       </form>
     </div>
@@ -194,17 +309,18 @@ footer{padding:2rem 0;border-top:1px solid var(--mist);font-size:.95rem}
 </main>
 
 <footer>
-  <div class="wrap">&copy; 2026 Abay Furniture. All rights reserved.</div>
+  <div class="wrap"><span>&copy; 2026 Abay Furniture. All rights reserved.</span><span>Sofas and como, made in Addis Ababa</span></div>
 </footer>
 
 <script>
+// To show a real photo on a product, put the file in an "images" folder and set img, e.g. img:"images/meda-sofa.jpg"
 const products = [
-  {n:"Meda Three-Seat Sofa", room:"Sofa", mat:"Solid wood frame, linen cover", p:"ETB 48,000", i:"sofa"},
-  {n:"Selam Two-Seat Sofa", room:"Sofa", mat:"Solid wood frame, fabric cover", p:"ETB 34,000", i:"sofa"},
-  {n:"Lalibela Armchair", room:"Sofa", mat:"Solid wood, cushioned seat", p:"ETB 14,500", i:"chair"},
-  {n:"Gonder Bedside Como", room:"Como", mat:"Hardwood, one drawer", p:"ETB 6,800", i:"bedside"},
-  {n:"Tana Three-Drawer Como", room:"Como", mat:"Hardwood, three drawers", p:"ETB 15,200", i:"como"},
-  {n:"Awash Tall Como", room:"Como", mat:"Hardwood, five drawers", p:"ETB 21,500", i:"como"}
+  {n:"Meda Three-Seat Sofa", room:"Sofa", mat:"Solid wood frame, linen cover", p:"ETB 48,000", i:"sofa", img:""},
+  {n:"Selam Two-Seat Sofa", room:"Sofa", mat:"Solid wood frame, fabric cover", p:"ETB 34,000", i:"sofa", img:""},
+  {n:"Lalibela Armchair", room:"Sofa", mat:"Solid wood, cushioned seat", p:"ETB 14,500", i:"chair", img:""},
+  {n:"Gonder Bedside Como", room:"Como", mat:"Hardwood, one drawer", p:"ETB 6,800", i:"bedside", img:""},
+  {n:"Tana Three-Drawer Como", room:"Como", mat:"Hardwood, three drawers", p:"ETB 15,200", i:"como", img:""},
+  {n:"Awash Tall Como", room:"Como", mat:"Hardwood, five drawers", p:"ETB 21,500", i:"como", img:""}
 ];
 const rooms = ["All", ...new Set(products.map(x => x.room))];
 const tabs = document.getElementById("tabs");
@@ -213,7 +329,9 @@ const grid = document.getElementById("grid");
 function render(room){
   grid.innerHTML = products.filter(x => room === "All" || x.room === room).map(x => `
     <article class="card">
-      <div class="thumb"><svg viewBox="0 0 120 80" role="img" aria-label="${x.n}"><use href="#${x.i}"/></svg></div>
+      <div class="thumb">${x.img
+        ? `<img src="${x.img}" alt="${x.n}" loading="lazy">`
+        : `<svg viewBox="0 0 120 80" role="img" aria-label="${x.n}"><use href="#${x.i}"/></svg>`}</div>
       <div class="info">
         <h3>${x.n}</h3>
         <span class="mat">${x.mat}</span>
@@ -229,6 +347,7 @@ rooms.forEach(r => {
   b.addEventListener("click", () => render(r));
   tabs.appendChild(b);
 });
+document.querySelectorAll(".coll").forEach(a => a.addEventListener("click", () => render(a.dataset.room)));
 render("All");
 
 document.getElementById("quote").addEventListener("submit", e => {
